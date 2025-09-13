@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bingo ITS Cipolletti - Público</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="topbar">
+        <h1><span class="brand">Bingo</span> ITS Cipolletti</h1>
+        <div class="top-actions">
+          <button id="fullscreen-btn" title="Pantalla completa">Pantalla completa</button>
+          <a href="/admin.html" class="admin-link">Admin</a>
+        </div>
+      </header>
+      <section class="current">
+        <div id="current-number" class="current-number">--</div>
+      </section>
+      <section class="recent-section">
+        <h2>Últimos números</h2>
+        <div id="recent" class="recent"></div>
+      </section>
+      <section>
+        <div id="grid" class="grid"></div>
+      </section>
+    </main>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/main.js"></script>
+  </body>
+  </html>

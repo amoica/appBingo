@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bingo ITS Cipolletti - Admin</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+  <h1><span class="brand">Bingo</span> ITS Cipolletti — Panel</h1>
+      <section id="login-section" class="card">
+        <h2><svg class="lock-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a5 5 0 00-5 5v3H6a2 2 0 00-2 2v8a2 2 0 002 2h12a2 2 0 002-2v-8a2 2 0 00-2-2h-1V7a5 5 0 00-5-5zm3 8V7a3 3 0 10-6 0v3h6z"/></svg>Login</h2>
+        <form id="login-form">
+          <div id="login-error" class="error">Credenciales inválidas</div>
+          <label>
+            Usuario
+            <input type="text" id="username" autocomplete="username" placeholder="Usuario" />
+          </label>
+          <label>
+            Clave
+            <input type="password" id="password" autocomplete="current-password" placeholder="Clave" minlength="8" />
+          </label>
+          <button type="submit">Ingresar</button>
+        </form>
+      </section>
+
+      <section id="admin-section" class="hidden">
+        <div class="admin-actions">
+          <input id="pick-input" type="number" min="1" max="99" placeholder="Número 1-99" />
+          <button id="pick-btn">Marcar número</button>
+          <button id="draw-btn">Sacar al azar</button>
+          <button id="reset-btn" class="secondary" title="Reiniciar tablero">Reiniciar</button>
+          <button id="logout-btn" class="secondary">Salir</button>
+        </div>
+        <div class="current">
+          <div id="current-number" class="current-number">--</div>
+        </div>
+        <section class="recent-section">
+          <h2>Últimos números</h2>
+          <div id="recent" class="recent"></div>
+        </section>
+        <div id="grid" class="grid"></div>
+      </section>
+      <p><a href="/">Volver a público</a></p>
+    </main>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/admin.js"></script>
+  </body>
+  </html>
